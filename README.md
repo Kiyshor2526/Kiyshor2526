@@ -109,39 +109,20 @@ print(me.motto())
 ## `~/stats`
 
 <div align="center">
-
-<a href="https://github.com/Kiyshor2526">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Kiyshor2526&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d0d0d&title_color=00FF41&icon_color=39FF14&text_color=ccffcc&border_radius=6"/>
-</a>
-<a href="https://github.com/Kiyshor2526">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kiyshor2526&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d0d0d&title_color=00FF41&text_color=ccffcc&langs_count=8&border_radius=6"/>
-</a>
-
+  <a href="https://github.com/Kiyshor2526">
+  </a>
+  <a href="https://github.com/Kiyshor2526">
+  </a>
 </div>
 
 <div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Kiyshor2526&theme=dark&hide_border=true&background=0D0D0D&ring=00FF41&fire=39FF14&currStreakLabel=00FF41&sideLabels=ccffcc&dates=555555&currStreakNum=ccffcc&sideNums=ccffcc&stroke=0D0D0D&border_radius=6)](https://git.io/streak-stats)
-
+  <img src="https://github-stats-alpha.vercel.app/api?username=Kiyshor2526&cc=0d1117&tc=70a5fd&ic=bf91f3&bc=0d1117" alt="Kiyshor's GitHub Stats"/>
 </div>
-
----
-
 ## `~/activity-graph`
 
 <div align="center">
 
 [![Kiyshor's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Kiyshor2526&bg_color=0d0d0d&color=00FF41&line=39FF14&point=ccffcc&area=true&area_color=003300&hide_border=true)](https://github.com/Kiyshor2526)
-
-</div>
-
----
-
-## `~/trophies`
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Kiyshor2526&theme=matrix&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/Kiyshor2526)
 
 </div>
 
